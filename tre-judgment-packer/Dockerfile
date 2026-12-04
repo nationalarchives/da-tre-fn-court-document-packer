@@ -1,4 +1,4 @@
-FROM public.ecr.aws/lambda/python:3.15.2026.11.19.13@sha256:daedfd8cfccf4cf3e64b2f1b650f50f5bcf5500b4cc3fe355030575d3f41672c
+FROM public.ecr.aws/lambda/python:3.15.2026.12.04.13@sha256:9810196cd268134c3e8cfbc85f2976c8996253e67f63401835dc7d7207f17568
 
 # Loading Variables from Github Actions environment
 ARG PIP_INDEX_URL
