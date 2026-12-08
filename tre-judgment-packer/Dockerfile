@@ -1,7 +1,5 @@
 FROM public.ecr.aws/lambda/python:3.15.2026.11.19.13@sha256:daedfd8cfccf4cf3e64b2f1b650f50f5bcf5500b4cc3fe355030575d3f41672c
 
-RUN dnf update -y rpm --releasever=2023.12.20261112 && dnf clean all
-
 # Loading Variables from Github Actions environment
 ARG PIP_INDEX_URL
 
